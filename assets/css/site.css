@@ -57,7 +57,39 @@ button { font: inherit; }
 .skip:focus { top: 1rem; }
 .wrap { width: min(1200px, calc(100% - 72px)); margin-inline: auto; }
 .masthead { min-height: 104px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--line); }
-.brand { flex-shrink: 0; display: block; width: 210px; }
+
+
+.brand {
+  flex-shrink: 0;
+  display: block;
+  width: 210px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--ink);
+}
+
+.brand-wordmark {
+  display: inline-block;
+  font-family: "ROImantics", Arial, sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  font-style: normal;
+  font-synthesis: none;
+  font-kerning: normal;
+  letter-spacing: normal;
+  line-height: 1.1;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.brand-heart {
+  color: var(--accent);
+}
+
+
 .masthead nav { display: flex; gap: clamp(14px, 3vw, 42px); align-items: center; justify-content: flex-end; margin-left: auto; flex-wrap: wrap; }
 .masthead nav a { font-size: .87rem; font-weight: 600; text-decoration: none; padding-block: 10px; }
 .theme-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: 0 0 auto; min-width: 44px; height: 44px; padding: 0 12px; border: 1px solid var(--line); border-radius: 24px; color: var(--ink); background: none; cursor: pointer; }
