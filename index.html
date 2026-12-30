@@ -11,10 +11,20 @@
   <meta property="og:description" content="Branding, marketing, advertising and digital monetisation.">
   <meta property="og:site_name" content="ROImantics">
   <title>ROImantics — Branding, Marketing &amp; Advertising</title>
-  <link rel="icon" type="image/svg+xml" href="assets/brand/symbol-light.svg" media="(prefers-color-scheme: light)">
-  <link rel="icon" type="image/svg+xml" href="assets/brand/symbol-dark.svg" media="(prefers-color-scheme: dark)">
+  
+  <link
+    rel="preload"
+    href="assets/fonts/ROImantics.woff2"
+    as="font"
+    type="font/woff2"
+    crossorigin
+  >
+
   <link rel="stylesheet" href="assets/css/brand.css">
   <link rel="stylesheet" href="assets/css/site.css">
+
+  <link rel="icon" type="image/svg+xml" href="assets/brand/symbol-light.svg" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/symbol-dark.svg" media="(prefers-color-scheme: dark)">
   <script src="assets/js/site.js" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Organization","name":"ROImantics","description":"An independent branding, marketing, advertising and digital monetisation business.","knowsAbout":["Branding","Creative strategy","Advertising","Marketing intelligence","Digital monetisation","Marketing technology"]}
@@ -24,9 +34,9 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead wrap">
     <a class="brand" href="./" aria-label="ROImantics home">
-      <img class="light-art" src="assets/brand/wordmark-light.svg" width="1472" height="293" alt="ROImantics">
-      <img class="dark-art" src="assets/brand/wordmark-dark.svg" width="1472" height="293" alt="ROImantics">
+      <span class="brand-wordmark" aria-hidden="true">R<span class="brand-heart">O</span>Imantics</span>
     </a>
+
     <nav aria-label="Primary navigation">
       <a href="#services">Services</a>
       <a href="#approach">Approach</a>
@@ -111,13 +121,23 @@
       </div>
     </section>
   </main>
-  <footer class="footer wrap">
-    <a class="brand" href="./" aria-label="ROImantics home">
-      <img class="light-art" src="assets/brand/wordmark-light.svg" width="1472" height="293" alt="ROImantics">
-      <img class="dark-art" src="assets/brand/wordmark-dark.svg" width="1472" height="293" alt="ROImantics">
-    </a>
-    <small>© <span id="year">2026</span> ROImantics.</small>
-    <a class="back-to-top" href="#main">Back to top <span class="ionicon action-icon" data-icon="arrow-up-outline" aria-hidden="true"></span></a>
-  </footer>
+  
+<footer class="footer wrap">
+  <a class="brand" href="./" aria-label="ROImantics home">
+    <span class="brand-wordmark" aria-hidden="true">R<span class="brand-heart">O</span>Imantics</span>
+  </a>
+
+  <small>© <span id="year">2026</span> ROImantics.</small>
+
+  <a class="back-to-top" href="#main">
+    Back to top
+    <span
+      class="ionicon action-icon"
+      data-icon="arrow-up-outline"
+      aria-hidden="true"
+    ></span>
+  </a>
+</footer>
+
 </body>
 </html>
