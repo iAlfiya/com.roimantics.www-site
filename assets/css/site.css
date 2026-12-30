@@ -1,3 +1,15 @@
+
+@font-face {
+  font-family: "ROImantics";
+  src: url("../fonts/ROImantics.woff2") format("woff2"),
+       url("../fonts/ROImantics.ttf") format("truetype"),
+       url("../fonts/ROImantics.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
 :root {
   color-scheme: light;
   --bg: var(--roi-light-bg);
