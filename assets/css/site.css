@@ -253,3 +253,43 @@ h1 em, h2 em { font-weight: 400; color: var(--accent); }
 [data-icon="repeat-outline"] { --icon-image: url("../icons/repeat-outline.svg"); }
 [data-icon="calendar-outline"] { --icon-image: url("../icons/calendar-outline.svg"); }
 [data-icon="arrow-up-outline"] { --icon-image: url("../icons/arrow-up-outline.svg"); }
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
+.footer > small {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  justify-content: center;
+  text-align: center;
+  width: auto;
+  order: 0;
+  margin: 0;
+}
+
+.footer > .back-to-top {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
+  margin-inline-start: 0;
+}
+
+@media (max-width: 650px) {
+  .footer {
+    grid-template-columns: 1fr;
+  }
+
+  .footer > small {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .footer > .back-to-top {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
