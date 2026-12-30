@@ -182,7 +182,15 @@ h1 em, h2 em { font-weight: 400; color: var(--accent); }
   .process li:nth-child(odd) { border-left: 1px solid #F7F1E366; }
   .process li:nth-child(-n+4) { border-bottom: 1px solid #F7F1E366; }
   .footer { flex-wrap: wrap; gap: 16px; }
-  .footer .brand { width: 140px; }
+  
+  .footer .brand {
+    width: 152px;
+  }
+
+  .footer .brand-wordmark {
+    font-size: 26px;
+  }
+
   .footer small { order: 3; width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
